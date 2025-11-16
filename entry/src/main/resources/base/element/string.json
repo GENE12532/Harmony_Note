@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "todo",
+      "value": "备忘录"
+    },
+    {
+      "name": "create_new_item",
+      "value": "新建"
+    },
+    {
+      "name": "todo_list",
+      "value": "待办事项"
+    },
+    {
+      "name": "todo_content",
+      "value": "请输入内容"
+    },
+    {
+      "name": "text_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "text_edit",
+      "value": "编辑"
+    },
+    {
+      "name": "text_delete",
+      "value": "删除"
+    },
+    {
+      "name": "text_done_progress",
+      "value": "已完成：%d/%d"
+    }
+  ]
+}

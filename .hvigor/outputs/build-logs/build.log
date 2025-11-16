@@ -1,0 +1,1253 @@
+[2025-11-13T20:32:39.542] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-13T20:32:40.120] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: false,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-13T20:32:43.056] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: appTasks], plugins: [] } }
+[2025-11-13T20:32:43.248] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-11-13T20:32:43.253] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2025-11-13T20:32:43.343] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-13T20:32:43.316] [DEBUG] debug-file - Project task initialization takes 6 ms 
+[2025-11-13T20:32:43.272] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-11-13T20:32:43.351] [DEBUG] debug-file - project has submodules:entry
+[2025-11-13T20:32:43.427] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-13T20:32:39.544] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.0.0',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2025-11-13T20:32:43.530] [DEBUG] debug-file - entry : clean cost memory 2.0449676513671875
+[2025-11-13T20:32:40.121] [DEBUG] debug-file - Since current hvigor version 6.0.6 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-11-13T20:32:43.557] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-11-13T20:32:43.056] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: appTasks]
+[2025-11-13T20:32:43.249] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-11-13T20:32:43.262] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-11-13T20:32:43.343] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:43.316] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-13T20:32:43.309] [DEBUG] debug-file - Sdk init in 46 ms 
+[2025-11-13T20:32:43.353] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-11-13T20:32:43.431] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-11-13T20:32:39.547] [DEBUG] debug-file - env: daemon=false
+[2025-11-13T20:32:43.530] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 420 ms 
+[2025-11-13T20:32:40.122] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-11-13T20:32:43.560] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-11-13T20:32:43.249] [DEBUG] debug-file - Product 'default' build option initialized
+[2025-11-13T20:32:43.317] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:43.265] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-11-13T20:32:43.356] [DEBUG] debug-file - load to the disk finished
+[2025-11-13T20:32:43.431] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-11-13T20:32:39.547] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--max-semi-space-size=16,--expose-gc
+[2025-11-13T20:32:43.532] [INFO] debug-file - Finished :entry:clean... after 70 ms 
+[2025-11-13T20:32:40.124] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:43.562] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2025-11-13T20:32:43.249] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-11-13T20:32:43.317] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:43.268] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:43.357] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-13T20:32:43.456] [DEBUG] debug-file - Configuration phase cost:3 s 335 ms 
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - Executing task ::clean
+[2025-11-13T20:32:43.562] [DEBUG] debug-file - Clear worker 0.
+[2025-11-13T20:32:43.317] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:43.425] [DEBUG] debug-file - Module MyApplication Collected Dependency: 
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:43.460] [DEBUG] debug-file - Configuration task cost before running: 3 s 349 ms 
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2025-11-13T20:32:43.562] [DEBUG] debug-file - Worker 0 has been cleared.
+[2025-11-13T20:32:43.324] [DEBUG] debug-file - hvigorfile, require result:  { default: { system: [Function: hapTasks], plugins: [] } }
+[2025-11-13T20:32:43.425] [DEBUG] debug-file - Module MyApplication's total dependency: 0
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:43.461] [DEBUG] debug-file - Executing task :entry:clean
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - MyApplication : clean cost memory 0.01970672607421875
+[2025-11-13T20:32:43.562] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-11-13T20:32:43.324] [DEBUG] debug-file - hvigorfile, binding system plugins [Function: hapTasks]
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2025-11-13T20:32:43.461] [DEBUG] debug-file - clean: Worker pool is inactive.
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 422 ms 
+[2025-11-13T20:32:43.562] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-11-13T20:32:43.326] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js
+- E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\cli\main\cli.js
+- D:\DevEco Studio\tools\hvigor\hvigor\bin\hvigor.js
+[2025-11-13T20:32:43.344] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:43.533] [INFO] debug-file - Finished ::clean... after 1 ms 
+[2025-11-13T20:32:43.563] [DEBUG] debug-file - Clear worker 1.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - Executing task :entry:init
+[2025-11-13T20:32:43.563] [DEBUG] debug-file - Worker 1 has been cleared.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:43.563] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-11-13T20:32:43.533] [DEBUG] debug-file - entry : init cost memory 0.0126953125
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:43.563] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-11-13T20:32:43.534] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 423 ms 
+[2025-11-13T20:32:43.564] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:43.534] [INFO] debug-file - Finished :entry:init... after 1 ms 
+[2025-11-13T20:32:43.572] [DEBUG] debug-file - worker[1] exits with exit code 0.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-13T20:32:43.534] [DEBUG] debug-file - Executing task ::init
+[2025-11-13T20:32:43.572] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:43.534] [DEBUG] debug-file - MyApplication : init cost memory 0.011474609375
+[2025-11-13T20:32:43.576] [DEBUG] debug-file - Current worker pool is terminated.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:43.534] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 423 ms 
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:43.534] [INFO] debug-file - Finished ::init... after 1 ms 
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:43.546] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:43.345] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2025-11-13T20:32:43.546] [DEBUG] debug-file - Obtain build option for module 'entry' target 'ohosTest'in this build.
+[2025-11-13T20:32:43.350] [DEBUG] debug-file - Module entry task initialization takes 4 ms 
+[2025-11-13T20:32:43.555] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-11-13T20:32:43.350] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-13T20:32:43.555] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-11-13T20:32:43.350] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:43.350] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:52.696] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-13T20:32:52.771] [DEBUG] debug-file - env: daemon=true
+[2025-11-13T20:32:52.698] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.0.0',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2025-11-13T20:32:53.713] [DEBUG] debug-file - java daemon tryConnect success
+[2025-11-13T20:32:53.755] [DEBUG] debug-file - session manager: set active socket. socketId=-Rurut-ZCx1iPw72AAAB
+[2025-11-13T20:32:54.873] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-13T20:32:54.885] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-13T20:32:54.887] [DEBUG] debug-file - Cache service initialization finished in 2 ms 
+[2025-11-13T20:32:54.890] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:57.445] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-13T20:32:57.446] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-13T20:32:57.662] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-11-13T20:32:57.662] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-11-13T20:32:57.663] [DEBUG] debug-file - Product 'default' build option initialized
+[2025-11-13T20:32:57.663] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-11-13T20:32:57.665] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2025-11-13T20:32:57.676] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-11-13T20:32:57.680] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-11-13T20:32:57.684] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-11-13T20:32:57.686] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-11-13T20:32:57.728] [DEBUG] debug-file - Sdk init in 50 ms 
+[2025-11-13T20:32:57.733] [DEBUG] debug-file - Project task initialization takes 5 ms 
+[2025-11-13T20:32:57.734] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-13T20:32:57.734] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:57.734] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-13T20:32:57.735] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:57.741] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-13T20:32:57.741] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-13T20:32:57.742] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js
+- E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+[2025-11-13T20:32:57.759] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-13T20:32:57.759] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:57.760] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:57.761] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:57.761] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:57.761] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:57.761] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2025-11-13T20:32:57.761] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:57.762] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:57.762] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:57.762] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:57.762] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:57.763] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-13T20:32:57.763] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-13T20:32:57.763] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-13T20:32:57.764] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-13T20:32:57.764] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-13T20:32:57.764] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-13T20:32:57.764] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2025-11-13T20:32:57.772] [DEBUG] debug-file - Module entry task initialization takes 7 ms 
+[2025-11-13T20:32:57.772] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-13T20:32:57.772] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:57.772] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-13T20:32:57.796] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 23 ms 
+[2025-11-13T20:32:57.796] [DEBUG] debug-file - project has submodules:entry
+[2025-11-13T20:32:57.798] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-11-13T20:32:57.804] [DEBUG] debug-file - load to the disk finished
+[2025-11-13T20:32:57.806] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-13T20:32:57.817] [DEBUG] debug-file - Module MyApplication Collected Dependency: 
+[2025-11-13T20:32:57.817] [DEBUG] debug-file - Module MyApplication's total dependency: 0
+[2025-11-13T20:32:57.818] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-13T20:32:57.822] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-11-13T20:32:57.822] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-11-13T20:32:57.826] [DEBUG] debug-file - Configuration phase cost:2 s 939 ms 
+[2025-11-13T20:32:57.829] [DEBUG] debug-file - Configuration task cost before running: 2 s 951 ms 
+[2025-11-13T20:32:57.836] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2025-11-13T20:32:57.838] [DEBUG] debug-file - Task 'entry:default@PreBuild' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.078] [DEBUG] debug-file - current product is not Atomic service.
+[2025-11-13T20:32:58.078] [DEBUG] debug-file - Use tool [win32: JAVA_HOME, CLASSPATH]
+ [ { JAVA_HOME: 'D:\\DevEco Studio\\jbr' }, { CLASSPATH: undefined } ]
+[2025-11-13T20:32:58.079] [DEBUG] debug-file - Use tool [win32: NODE_HOME]
+ [ { NODE_HOME: 'D:\\DevEco Studio\\tools\\node' } ]
+[2025-11-13T20:32:58.079] [DEBUG] debug-file - entry : default@PreBuild cost memory 4.334228515625
+[2025-11-13T20:32:58.080] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 202 ms 
+[2025-11-13T20:32:58.084] [INFO] debug-file - Finished :entry:default@PreBuild... after 244 ms 
+[2025-11-13T20:32:58.085] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2025-11-13T20:32:58.086] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.086] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.0425872802734375
+[2025-11-13T20:32:58.087] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 209 ms 
+[2025-11-13T20:32:58.087] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 2 ms 
+[2025-11-13T20:32:58.088] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2025-11-13T20:32:58.089] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.091] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.06941986083984375
+[2025-11-13T20:32:58.091] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 214 ms 
+[2025-11-13T20:32:58.092] [INFO] debug-file - Finished :entry:default@GenerateMetadata... after 4 ms 
+[2025-11-13T20:32:58.093] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2025-11-13T20:32:58.093] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.01611328125
+[2025-11-13T20:32:58.093] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 216 ms 
+[2025-11-13T20:32:58.093] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2025-11-13T20:32:58.096] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2025-11-13T20:32:58.096] [DEBUG] debug-file - Task 'entry:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.097] [DEBUG] debug-file - Change app api release type with 'Release'
+[2025-11-13T20:32:58.098] [DEBUG] debug-file - Change app compile API version with '6.0.0.47'
+[2025-11-13T20:32:58.098] [DEBUG] debug-file - Change app target API version with '60000020'
+[2025-11-13T20:32:58.098] [DEBUG] debug-file - Change app minimum API version with '60000020'
+[2025-11-13T20:32:58.098] [DEBUG] debug-file - Use cli appEnvironment
+[2025-11-13T20:32:58.100] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.166229248046875
+[2025-11-13T20:32:58.100] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 222 ms 
+[2025-11-13T20:32:58.100] [INFO] debug-file - Finished :entry:default@MergeProfile... after 5 ms 
+[2025-11-13T20:32:58.102] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2025-11-13T20:32:58.104] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.106] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.07236480712890625
+[2025-11-13T20:32:58.106] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 229 ms 
+[2025-11-13T20:32:58.107] [INFO] debug-file - Finished :entry:default@CreateBuildProfile... after 5 ms 
+[2025-11-13T20:32:58.109] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2025-11-13T20:32:58.110] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.01634979248046875
+[2025-11-13T20:32:58.110] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 232 ms 
+[2025-11-13T20:32:58.110] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2025-11-13T20:32:58.112] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2025-11-13T20:32:58.121] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.122] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.21279144287109375
+[2025-11-13T20:32:58.122] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 244 ms 
+[2025-11-13T20:32:58.122] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 11 ms 
+[2025-11-13T20:32:58.132] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2025-11-13T20:32:58.133] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.032501220703125
+[2025-11-13T20:32:58.134] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 256 ms 
+[2025-11-13T20:32:58.134] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 2 ms 
+[2025-11-13T20:32:58.137] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2025-11-13T20:32:58.138] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.01753997802734375
+[2025-11-13T20:32:58.138] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 260 ms 
+[2025-11-13T20:32:58.138] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2025-11-13T20:32:58.140] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2025-11-13T20:32:58.146] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***n', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'entry-default'
+    }
+  ]
+}
+[2025-11-13T20:32:58.148] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.35945892333984375
+[2025-11-13T20:32:58.148] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 270 ms 
+[2025-11-13T20:32:58.149] [INFO] debug-file - Finished :entry:default@MakePackInfo... after 8 ms 
+[2025-11-13T20:32:58.151] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2025-11-13T20:32:58.151] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2025-11-13T20:32:58.152] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.153] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.05947113037109375
+[2025-11-13T20:32:58.153] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 275 ms 
+[2025-11-13T20:32:58.153] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 3 ms 
+[2025-11-13T20:32:58.155] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2025-11-13T20:32:58.156] [DEBUG] debug-file - Task 'entry:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.158] [DEBUG] debug-file - [
+  'D:\\DevEco Studio\\tools\\node\\node.exe',
+  'D:\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\bin\\ark\\ts2abc.js',
+  '--target-api-version',
+  '20'
+]
+[2025-11-13T20:32:58.328] [DEBUG] debug-file - 13.0.1.0
+[2025-11-13T20:32:58.331] [DEBUG] debug-file - No need to add fake ui ability because of not in preview process.
+[2025-11-13T20:32:58.332] [DEBUG] debug-file - entry : default@ProcessProfile cost memory -8.600372314453125
+[2025-11-13T20:32:58.332] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 454 ms 
+[2025-11-13T20:32:58.332] [INFO] debug-file - Finished :entry:default@ProcessProfile... after 178 ms 
+[2025-11-13T20:32:58.335] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2025-11-13T20:32:58.342] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.0970001220703125
+[2025-11-13T20:32:58.342] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 464 ms 
+[2025-11-13T20:32:58.344] [INFO] debug-file - Finished :entry:default@ProcessRouterMap... after 7 ms 
+[2025-11-13T20:32:58.348] [DEBUG] debug-file - Executing task :entry:default@ProcessShareConfig
+[2025-11-13T20:32:58.354] [DEBUG] debug-file - entry : default@ProcessShareConfig cost memory 0.08116912841796875
+[2025-11-13T20:32:58.354] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 476 ms 
+[2025-11-13T20:32:58.355] [INFO] debug-file - Finished :entry:default@ProcessShareConfig... after 7 ms 
+[2025-11-13T20:32:58.357] [DEBUG] debug-file - Executing task :entry:default@ProcessStartupConfig
+[2025-11-13T20:32:58.358] [DEBUG] debug-file - Task 'entry:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.360] [DEBUG] debug-file - entry : default@ProcessStartupConfig cost memory 0.10079193115234375
+[2025-11-13T20:32:58.360] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 482 ms 
+[2025-11-13T20:32:58.361] [INFO] debug-file - Finished :entry:default@ProcessStartupConfig... after 3 ms 
+[2025-11-13T20:32:58.362] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2025-11-13T20:32:58.363] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.03009033203125
+[2025-11-13T20:32:58.363] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 485 ms 
+[2025-11-13T20:32:58.363] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 2 ms 
+[2025-11-13T20:32:58.365] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2025-11-13T20:32:58.367] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2025-11-13T20:32:58.367] [DEBUG] debug-file - Task 'entry:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.369] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.15427398681640625
+[2025-11-13T20:32:58.371] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 493 ms 
+[2025-11-13T20:32:58.373] [INFO] debug-file - Finished :entry:default@ProcessResource... after 4 ms 
+[2025-11-13T20:32:58.377] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2025-11-13T20:32:58.378] [DEBUG] debug-file - Task 'entry:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.388] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.6289749145507812
+[2025-11-13T20:32:58.388] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 510 ms 
+[2025-11-13T20:32:58.394] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 12 ms 
+[2025-11-13T20:32:58.396] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2025-11-13T20:32:58.402] [DEBUG] debug-file - Worker dispatch failed, running processLibs on main thread.
+[2025-11-13T20:32:58.403] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.34595489501953125
+[2025-11-13T20:32:58.403] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 525 ms 
+[2025-11-13T20:32:58.404] [INFO] debug-file - Finished :entry:default@ProcessLibs... after 8 ms 
+[2025-11-13T20:32:58.405] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2025-11-13T20:32:58.406] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2025-11-13T20:32:58.418] [DEBUG] debug-file - Use tool [D:\DevEco Studio\sdk\default\openharmony\toolchains\restool.exe]
+ [
+  'D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\restool.exe',
+  '-l',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2025-11-13T20:32:58.420] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 208756736,
+  heapTotal: 166031360,
+  heapUsed: 137049488,
+  external: 3031895,
+  arrayBuffers: 130635
+} os memoryUsage :14.187919616699219
+[2025-11-13T20:32:58.574] [DEBUG] debug-file - Info: Pack: normal pack mode
+
+[2025-11-13T20:32:58.629] [DEBUG] debug-file - Info: hardware concurrency count is : 20
+Info: thread count is : 20
+
+[2025-11-13T20:32:58.629] [DEBUG] debug-file - Info: thread pool is started
+
+[2025-11-13T20:32:58.630] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2025-11-13T20:32:58.637] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2025-11-13T20:32:58.637] [DEBUG] debug-file - Warning: 'E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources\base\media\background.png' is defined repeatedly.
+Warning: 'E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources\base\media\foreground.png' is defined repeatedly.
+Warning: 'E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources\base\media\layered_image.json' is defined repeatedly.
+
+[2025-11-13T20:32:58.650] [DEBUG] debug-file - Info: GenericCompiler::CompileFiles
+
+[2025-11-13T20:32:58.658] [DEBUG] debug-file - 11-13 20:32:58.658 36964 34252 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+11-13 20:32:58.658 36964 34252 E C01400/ImageTranscoderUtils: ImageFilter IN E:\Desktop\Harmony_project\MyApplication\AppScope\resources\base\media\background.png
+
+[2025-11-13T20:32:58.711] [DEBUG] debug-file - 11-13 20:32:58.712 36964 34252 E C01400/ImageTranscoderUtils: DecodeToRGBA IN
+
+[2025-11-13T20:32:58.711] [DEBUG] debug-file - 11-13 20:32:58.712 36964 34252 E C01400/ImageTranscoderUtils: ImageFilter IN E:\Desktop\Harmony_project\MyApplication\AppScope\resources\base\media\foreground.png
+
+[2025-11-13T20:32:58.761] [DEBUG] debug-file - Info: can't scale media json file.
+
+[2025-11-13T20:32:58.761] [DEBUG] debug-file - Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at E:\Desktop\Harmony_project\MyApplication\AppScope\resources\base\media\background.png
+Warning: The width or height of the png file referenced by the icon exceeds the limit (41 pixels)
+at E:\Desktop\Harmony_project\MyApplication\AppScope\resources\base\media\foreground.png
+Warning: E:\Desktop\Harmony_project\MyApplication\AppScope\resources\base\media\layered_image.json is not png format
+
+[2025-11-13T20:32:58.777] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2025-11-13T20:32:58.778] [DEBUG] debug-file - Info: thread pool is stopped
+
+[2025-11-13T20:32:58.853] [DEBUG] debug-file - entry : default@CompileResource cost memory 1.0146408081054688
+[2025-11-13T20:32:58.853] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 975 ms 
+[2025-11-13T20:32:58.854] [INFO] debug-file - Finished :entry:default@CompileResource... after 447 ms 
+[2025-11-13T20:32:58.856] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2025-11-13T20:32:58.856] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.860] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.0630340576171875
+[2025-11-13T20:32:58.860] [DEBUG] debug-file - runTaskFromQueue task cost before running: 3 s 983 ms 
+[2025-11-13T20:32:58.861] [INFO] debug-file - Finished :entry:default@DoNativeStrip... after 5 ms 
+[2025-11-13T20:32:58.862] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2025-11-13T20:32:58.863] [DEBUG] debug-file - obfuscationOptions: undefined
+[2025-11-13T20:32:58.883] [DEBUG] debug-file - build config:
+[2025-11-13T20:32:58.883] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  hotReloadBuild: undefined,
+  watchMode: 'false',
+  aceProfilePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\DevEco Studio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader',
+  modulePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'E:\\Desktop\\Harmony_project\\MyApplication',
+  compileSdkVersion: 20,
+  compatibleSdkVersion: 20,
+  compatibleSdkVersionStage: undefined,
+  bundleName: 'c***n',
+  etsLoaderVersion: '6.0.0.47',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: '9c14763ac5b82fdf4102f1de0ae278aa',
+  externalApiPaths: [ 'D:\\DevEco Studio\\sdk\\default\\hms\\ets' ],
+  compilerTypes: [],
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 20,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: {
+    caseSensitiveCheck: true,
+    useNormalizedOHMUrl: true,
+    noExternalImportByPath: true
+  },
+  buildDir: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build',
+  deviceTypes: [ 'phone', 'tablet' ],
+  useNormalizedOHMUrl: true,
+  pkgContextInfo: {
+    '@ohos/hypium': {
+      packageName: '@ohos/hypium',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.24',
+      entryPath: 'index.js',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    '@ohos/hamock': {
+      packageName: '@ohos/hamock',
+      bundleName: '*****',
+      moduleName: '',
+      version: '1.0.0',
+      entryPath: 'index.ets',
+      isSO: false,
+      dependencyAlias: ''
+    },
+    entry: {
+      packageName: 'entry',
+      bundleName: '*****',
+      moduleName: '',
+      version: '',
+      entryPath: 'src/main/',
+      isSO: false,
+      dependencyAlias: ''
+    }
+  },
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: { requestPermissions: undefined, definePermissions: undefined },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: true,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  depName2DepInfo: {},
+  rootPathSet: [ 'E:\\Desktop\\Harmony_project\\MyApplication' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  useTscResolve: false,
+  singleFileEmit: false,
+  userProjectConfig: {
+    autoLazyImport: false,
+    allowEmptyBundleName: false,
+    reExportCheckMode: 'noCheck',
+    executionMode: 'memory',
+    usePathPlaceholder: false,
+    writeRollupCache: true,
+    isExpandImportEnabled: false,
+    expandImportExclude: '',
+    ignoreCrossplatformCheck: false,
+    isPreloadSoEnabled: false
+  },
+  skipOhModulesLint: false,
+  executionMode: 'memory',
+  autoLazyImport: false,
+  allowEmptyBundleName: false,
+  reExportCheckMode: 'noCheck',
+  usePathPlaceholder: false,
+  writeRollupCache: true,
+  isExpandImportEnabled: false,
+  expandImportExclude: '',
+  ignoreCrossplatformCheck: false,
+  isPreloadSoEnabled: false,
+  arkCompileCachePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule',
+  aceModuleJsonPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\ark_module.json',
+  appResource: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '6d54209770cf6378bf0483a1f97fb302',
+  runtimeOS: 'HarmonyOS',
+  sdkInfo: 'false:20:6.0.0.47:Release',
+  aceModuleRoot: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  shouldCollectDirectImportees: false,
+  isByteCodeHarOptimize: false,
+  expandImportPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+      belongProjectPath: 'E:\\Desktop\\Harmony_project\\MyApplication'
+    },
+    'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+      belongProjectPath: 'E:\\Desktop\\Harmony_project\\MyApplication'
+    },
+    'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\src\\ohosTest': {
+      moduleName: 'entry_test',
+      modulePkgPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+      belongProjectPath: 'E:\\Desktop\\Harmony_project\\MyApplication'
+    },
+    'E:\\Desktop\\Harmony_project\\MyApplication\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry',
+      belongProjectPath: 'E:\\Desktop\\Harmony_project\\MyApplication'
+    },
+    'E:\\Desktop\\Harmony_project\\MyApplication': {
+      moduleName: 'MyApplication',
+      modulePkgPath: 'E:\\Desktop\\Harmony_project\\MyApplication',
+      belongProjectPath: 'E:\\Desktop\\Harmony_project\\MyApplication'
+    }
+  },
+  pkgJsonFileHash: '436a714e467974507a74f97c6c5e18a0',
+  allModulePaths: [ 'E:\\Desktop\\Harmony_project\\MyApplication\\entry' ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  byteCodeHarToDependencyKeys: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\src\\mock\\mock-config.json5',
+    mockConfigKey2ModuleInfo: {},
+    source2ModuleIdMap: {}
+  },
+  copyCodeResourceEnable: true,
+  copyCodeResourceExcludes: [],
+  copyCodeResourceIncludes: undefined,
+  uiTransformOptimization: false,
+  sdkPath: 'D:/DevEco Studio/sdk',
+  needPreloadSoFileSet: {},
+  preloadSoFilePath: 'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\preload\\default\\preload.json',
+  useSourceHash: false,
+  localModuleParamMap: {},
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2025-11-13T20:32:58.883] [DEBUG] debug-file - Compile arkts with external api path: D:\DevEco Studio\sdk\default\hms\ets
+[2025-11-13T20:32:58.884] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-11-13T20:32:58.885] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-11-13T20:32:58.885] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-11-13T20:32:58.888] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-11-13T20:32:58.890] [DEBUG] debug-file - default@CompileArkTS work[0] is submitted.
+[2025-11-13T20:32:58.891] [DEBUG] debug-file - default@CompileArkTS work[0] is pushed to ready queue.
+[2025-11-13T20:32:58.891] [DEBUG] debug-file - A work dispatched to worker[19] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.891] [DEBUG] debug-file - A work dispatched to worker[18] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.891] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[16] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[13] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[12] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.892] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - default@CompileArkTS work[0] has been dispatched to worker[4].
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - default@CompileArkTS work[0] is dispatched.
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - CopyResources startTime: 38740614804700
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - default@CompileArkTS work[1] is submitted.
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - default@CompileArkTS work[1] is pushed to ready queue.
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - A work dispatched to worker[19] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.894] [DEBUG] debug-file - Create  resident worker with id: 18.
+[2025-11-13T20:32:58.896] [DEBUG] debug-file - default@CompileArkTS work[1] has been dispatched to worker[18].
+[2025-11-13T20:32:58.896] [DEBUG] debug-file - default@CompileArkTS work[1] is dispatched.
+[2025-11-13T20:32:58.896] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 2.2567214965820312
+[2025-11-13T20:32:58.898] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2025-11-13T20:32:58.902] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.1320953369140625
+[2025-11-13T20:32:58.902] [DEBUG] debug-file - runTaskFromQueue task cost before running: 4 s 24 ms 
+[2025-11-13T20:32:58.902] [INFO] debug-file - Finished :entry:default@BuildJS... after 4 ms 
+[2025-11-13T20:32:58.905] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2025-11-13T20:32:58.906] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:32:58.906] [DEBUG] debug-file - default@CacheNativeLibs work[2] is submitted.
+[2025-11-13T20:32:58.907] [DEBUG] debug-file - default@CacheNativeLibs work[2] is pushed to ready queue.
+[2025-11-13T20:32:58.907] [DEBUG] debug-file - A work dispatched to worker[19] failed because unable to get work from ready queue.
+[2025-11-13T20:32:58.907] [DEBUG] debug-file - A work dispatched to worker[18] failed because of worker busy.
+[2025-11-13T20:32:58.907] [DEBUG] debug-file - Create  resident worker with id: 17.
+[2025-11-13T20:32:58.909] [DEBUG] debug-file - default@CacheNativeLibs work[2] has been dispatched to worker[17].
+[2025-11-13T20:32:58.909] [DEBUG] debug-file - default@CacheNativeLibs work[2] is dispatched.
+[2025-11-13T20:32:58.909] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.1891937255859375
+[2025-11-13T20:33:00.093] [DEBUG] debug-file - worker[18] has one work done.
+[2025-11-13T20:33:00.093] [DEBUG] debug-file - CopyResources is end, endTime: 38741813859000
+[2025-11-13T20:33:00.094] [DEBUG] debug-file - default@CompileArkTS work[1] done.
+[2025-11-13T20:33:00.094] [DEBUG] debug-file - A work dispatched to worker[18] failed because unable to get work from ready queue.
+[2025-11-13T20:33:00.096] [DEBUG] debug-file - worker[17] has one work done.
+[2025-11-13T20:33:00.096] [DEBUG] debug-file - default@CacheNativeLibs work[2] done.
+[2025-11-13T20:33:00.096] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-11-13T20:33:00.096] [INFO] debug-file - Finished :entry:default@CacheNativeLibs... after 13 ms 
+[2025-11-13T20:33:07.204] [WARN] debug-file - [33mWARN: [33m[33mArkTS:WARN File: E:/Desktop/Harmony_project/MyApplication/entry/src/main/ets/entryability/EntryAbility.ets:9:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: E:/Desktop/Harmony_project/MyApplication/entry/src/main/ets/store/KVStoreManager.ets:106:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+
+[2025-11-13T20:33:07.204] [DEBUG] debug-file - Ark compile task finished.finished time is 38748924987900
+[2025-11-13T20:33:07.206] [DEBUG] debug-file - worker[4] has one work done.
+[2025-11-13T20:33:07.208] [DEBUG] debug-file - default@CompileArkTS work[0] done.
+[2025-11-13T20:33:07.208] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2025-11-13T20:33:07.210] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 5 s 307 ms 
+[2025-11-13T20:33:07.211] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2025-11-13T20:33:07.211] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2025-11-13T20:33:07.211] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:33:07.214] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.07468414306640625
+[2025-11-13T20:33:07.214] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 336 ms 
+[2025-11-13T20:33:07.214] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 4 ms 
+[2025-11-13T20:33:07.215] [DEBUG] debug-file - Executing task :entry:default@ProcessCompiledResources
+[2025-11-13T20:33:07.216] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2025-11-13T20:33:07.216] [DEBUG] debug-file - Task 'entry:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2025-11-13T20:33:07.216] [DEBUG] debug-file - entry : default@ProcessCompiledResources cost memory 0.06447601318359375
+[2025-11-13T20:33:07.216] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 339 ms 
+[2025-11-13T20:33:07.216] [INFO] debug-file - Finished :entry:default@ProcessCompiledResources... after 1 ms 
+[2025-11-13T20:33:07.219] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2025-11-13T20:33:07.223] [DEBUG] debug-file - Use tool [D:\DevEco Studio\sdk\default\openharmony\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--ets-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  '--pkg-context-path',
+  'E:\\Desktop\\Harmony_project\\MyApplication\\entry\\build\\default\\intermediates\\loader\\default\\pkgContextInfo.json'
+]
+[2025-11-13T20:33:07.273] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"pack success"}
+[2025-11-13T20:33:07.276] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.6385116577148438
+[2025-11-13T20:33:07.277] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 399 ms 
+[2025-11-13T20:33:07.277] [INFO] debug-file - Finished :entry:default@PackageHap... after 58 ms 
+[2025-11-13T20:33:07.279] [DEBUG] debug-file - Executing task :entry:default@PackingCheck
+[2025-11-13T20:33:07.284] [DEBUG] debug-file - entry : default@PackingCheck cost memory 0.33495330810546875
+[2025-11-13T20:33:07.285] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 407 ms 
+[2025-11-13T20:33:07.285] [INFO] debug-file - Finished :entry:default@PackingCheck... after 6 ms 
+[2025-11-13T20:33:07.287] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2025-11-13T20:33:07.287] [WARN] debug-file - Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in E:\Desktop\Harmony_project\MyApplication\build-profile.json5.
+[2025-11-13T20:33:07.288] [DEBUG] debug-file - entry : default@SignHap cost memory 0.06256866455078125
+[2025-11-13T20:33:07.288] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 411 ms 
+[2025-11-13T20:33:07.289] [INFO] debug-file - Finished :entry:default@SignHap... after 2 ms 
+[2025-11-13T20:33:07.290] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2025-11-13T20:33:07.291] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.09371185302734375
+[2025-11-13T20:33:07.291] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 413 ms 
+[2025-11-13T20:33:07.291] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 2 ms 
+[2025-11-13T20:33:07.291] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2025-11-13T20:33:07.292] [DEBUG] debug-file - entry : assembleHap cost memory 0.01444244384765625
+[2025-11-13T20:33:07.292] [DEBUG] debug-file - runTaskFromQueue task cost before running: 12 s 414 ms 
+[2025-11-13T20:33:07.292] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2025-11-13T20:33:07.302] [INFO] debug-file - BUILD SUCCESSFUL in 12 s 424 ms 
+[2025-11-13T20:33:07.304] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\AppScope\app.json5 cache by regenerate.
+[2025-11-13T20:33:07.304] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.305] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.305] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\entry\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.305] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources\base\profile\main_pages.json cache by regenerate.
+[2025-11-13T20:33:07.306] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\hvigor\hvigor-config.json5 cache by regenerate.
+[2025-11-13T20:33:07.306] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-11-13T20:33:07.306] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\entry\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.306] [DEBUG] debug-file - Update task entry:default@PreBuild input file:E:\Desktop\Harmony_project\MyApplication\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.307] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:5 ms .
+[2025-11-13T20:33:07.307] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2025-11-13T20:33:07.308] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:1 ms .
+[2025-11-13T20:33:07.308] [DEBUG] debug-file - Update task entry:default@GenerateMetadata input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.308] [DEBUG] debug-file - Update task entry:default@GenerateMetadata output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\hap_metadata\default\output_metadata.json cache.
+[2025-11-13T20:33:07.308] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata post-execution cost:1 ms .
+[2025-11-13T20:33:07.309] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\Desktop\Harmony_project\MyApplication\AppScope\app.json5 cache by regenerate.
+[2025-11-13T20:33:07.309] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\Desktop\Harmony_project\MyApplication\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.309] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.310] [DEBUG] debug-file - Update task entry:default@MergeProfile output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\merge_profile\default\module.json cache.
+[2025-11-13T20:33:07.310] [DEBUG] debug-file - Incremental task entry:default@MergeProfile post-execution cost:2 ms .
+[2025-11-13T20:33:07.310] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:E:\Desktop\Harmony_project\MyApplication\AppScope\app.json5 cache by regenerate.
+[2025-11-13T20:33:07.310] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:E:\Desktop\Harmony_project\MyApplication\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.311] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\profile\default\BuildProfile.ets cache.
+[2025-11-13T20:33:07.311] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile post-execution cost:1 ms .
+[2025-11-13T20:33:07.311] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache.
+[2025-11-13T20:33:07.311] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2025-11-13T20:33:07.311] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:E:\Desktop\Harmony_project\MyApplication\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2025-11-13T20:33:07.312] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2025-11-13T20:33:07.312] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\Desktop\Harmony_project\MyApplication\AppScope\app.json5 cache by regenerate.
+[2025-11-13T20:33:07.312] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.313] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\Desktop\Harmony_project\MyApplication\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.313] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources\base\profile\backup_config.json cache by regenerate.
+[2025-11-13T20:33:07.313] [DEBUG] debug-file - Update task entry:default@MakePackInfo output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\pack.info cache.
+[2025-11-13T20:33:07.314] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo post-execution cost:2 ms .
+[2025-11-13T20:33:07.314] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2025-11-13T20:33:07.314] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2025-11-13T20:33:07.315] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2025-11-13T20:33:07.316] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:2 ms .
+[2025-11-13T20:33:07.316] [DEBUG] debug-file - Update task entry:default@ProcessProfile input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\merge_profile\default\module.json cache by regenerate.
+[2025-11-13T20:33:07.316] [DEBUG] debug-file - Update task entry:default@ProcessProfile output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\process_profile\default\module.json cache.
+[2025-11-13T20:33:07.316] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile post-execution cost:1 ms .
+[2025-11-13T20:33:07.317] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\Desktop\Harmony_project\MyApplication\entry\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.317] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\Desktop\Harmony_project\MyApplication\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.317] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.317] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.318] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\router_map\default\temp-router-map.json cache.
+[2025-11-13T20:33:07.318] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\router_map\default\loader-router-map.json cache.
+[2025-11-13T20:33:07.318] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap post-execution cost:2 ms .
+[2025-11-13T20:33:07.318] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\Desktop\Harmony_project\MyApplication\entry\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.319] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\Desktop\Harmony_project\MyApplication\oh-package.json5 cache by regenerate.
+[2025-11-13T20:33:07.319] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\module.json5 cache by regenerate.
+[2025-11-13T20:33:07.319] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.319] [DEBUG] debug-file - Update task entry:default@ProcessShareConfig output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\share_config\default\temp-share-config.json cache.
+[2025-11-13T20:33:07.319] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig post-execution cost:2 ms .
+[2025-11-13T20:33:07.320] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.320] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\startup\default\startup_config.json cache.
+[2025-11-13T20:33:07.320] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig post-execution cost:1 ms .
+[2025-11-13T20:33:07.320] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resConfig.json cache.
+[2025-11-13T20:33:07.321] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\opt-compression.json cache.
+[2025-11-13T20:33:07.321] [DEBUG] debug-file - Incremental task entry:default@ProcessResource post-execution cost:1 ms .
+[2025-11-13T20:33:07.322] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\Desktop\Harmony_project\MyApplication\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-11-13T20:33:07.322] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.322] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\router_map\default\temp-router-map.json cache by regenerate.
+[2025-11-13T20:33:07.322] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\loader.json cache.
+[2025-11-13T20:33:07.323] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:2 ms .
+[2025-11-13T20:33:07.323] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:E:\Desktop\Harmony_project\MyApplication\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.323] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:E:\Desktop\Harmony_project\MyApplication\entry\build-profile.json5 cache by regenerate.
+[2025-11-13T20:33:07.324] [DEBUG] debug-file - Update task entry:default@ProcessLibs output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\libs\default cache.
+[2025-11-13T20:33:07.324] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs post-execution cost:1 ms .
+[2025-11-13T20:33:07.325] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\resources cache by regenerate.
+[2025-11-13T20:33:07.329] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\Desktop\Harmony_project\MyApplication\AppScope\resources cache by regenerate.
+[2025-11-13T20:33:07.331] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\process_profile\default\module.json cache by regenerate.
+[2025-11-13T20:33:07.331] [DEBUG] debug-file - Update task entry:default@CompileResource input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2025-11-13T20:33:07.331] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default cache.
+[2025-11-13T20:33:07.337] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2025-11-13T20:33:07.337] [DEBUG] debug-file - Update task entry:default@CompileResource output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\r\default cache.
+[2025-11-13T20:33:07.338] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:14 ms .
+[2025-11-13T20:33:07.338] [DEBUG] debug-file - Update task entry:default@DoNativeStrip input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-11-13T20:33:07.338] [DEBUG] debug-file - Update task entry:default@DoNativeStrip output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\stripped_native_libs\default cache.
+[2025-11-13T20:33:07.338] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip post-execution cost:1 ms .
+[2025-11-13T20:33:07.339] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-11-13T20:33:07.340] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-11-13T20:33:07.340] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-11-13T20:33:07.341] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-11-13T20:33:07.341] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\src\main\ets cache by regenerate.
+[2025-11-13T20:33:07.344] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.344] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-11-13T20:33:07.344] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:E:\Desktop\Harmony_project\MyApplication\entry\src\mock\mock-config.json5 cache by regenerate.
+[2025-11-13T20:33:07.344] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\ets cache.
+[2025-11-13T20:33:07.345] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:7 ms .
+[2025-11-13T20:33:07.346] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-11-13T20:33:07.346] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-11-13T20:33:07.347] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-11-13T20:33:07.347] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-11-13T20:33:07.347] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.348] [DEBUG] debug-file - Update task entry:default@BuildJS output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\js cache.
+[2025-11-13T20:33:07.348] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:3 ms .
+[2025-11-13T20:33:07.348] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-11-13T20:33:07.348] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-11-13T20:33:07.349] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\patch\default\base_native_libs.json cache.
+[2025-11-13T20:33:07.349] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs post-execution cost:2 ms .
+[2025-11-13T20:33:07.349] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-11-13T20:33:07.349] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\package\default\module.json cache.
+[2025-11-13T20:33:07.350] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2025-11-13T20:33:07.350] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2025-11-13T20:33:07.350] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-11-13T20:33:07.350] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-11-13T20:33:07.351] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2025-11-13T20:33:07.354] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2025-11-13T20:33:07.355] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2025-11-13T20:33:07.355] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2025-11-13T20:33:07.356] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-13T20:33:07.356] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-11-13T20:33:07.356] [DEBUG] debug-file - Update task entry:default@PackageHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-11-13T20:33:07.356] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2025-11-13T20:33:07.356] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2025-11-13T20:33:07.357] [DEBUG] debug-file - Update task entry:default@PackageHap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2025-11-13T20:33:07.357] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:8 ms .
+[2025-11-13T20:33:07.357] [DEBUG] debug-file - Update task entry:default@SignHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-unsigned.hap cache by regenerate.
+[2025-11-13T20:33:07.357] [DEBUG] debug-file - Update task entry:default@SignHap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2025-11-13T20:33:07.357] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:1 ms .
+[2025-11-13T20:33:07.358] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-11-13T20:33:07.358] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-11-13T20:33:07.360] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\symbol cache.
+[2025-11-13T20:33:07.361] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:4 ms .
+[2025-11-13T20:33:07.391] [DEBUG] debug-file - Cleanup worker 0.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Current idle worker size: 4.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Current resident worker size: 5.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Cleanup worker 1.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2025-11-13T20:33:07.392] [DEBUG] debug-file - Current idle worker size: 3.
+[2025-11-13T20:33:07.393] [DEBUG] debug-file - Current resident worker size: 5.
+[2025-11-13T20:33:07.393] [DEBUG] debug-file - Cleanup worker 18.
+[2025-11-13T20:33:07.394] [DEBUG] debug-file - Worker 18 has been cleaned up.
+[2025-11-13T20:33:07.394] [DEBUG] debug-file - Current idle worker size: 2.
+[2025-11-13T20:33:07.394] [DEBUG] debug-file - Current resident worker size: 5.
+[2025-11-13T20:33:07.395] [DEBUG] debug-file - Cleanup worker 17.
+[2025-11-13T20:33:07.398] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-13T20:33:07.399] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-13T20:33:07.395] [DEBUG] debug-file - Worker 17 has been cleaned up.
+[2025-11-13T20:33:07.395] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-11-13T20:33:07.396] [DEBUG] debug-file - Current resident worker size: 5.
+[2025-11-13T20:33:07.400] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-13T20:33:07.402] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-11-13T20:33:07.408] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-13T20:33:07.408] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-13T20:33:07.416] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2025-11-13T20:33:07.420] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2025-11-13T20:33:07.426] [DEBUG] debug-file - worker[18] exits with exit code 1.
+[2025-11-13T20:33:07.427] [DEBUG] debug-file - worker[17] exits with exit code 1.
+[2025-11-16T15:47:46.293] [DEBUG] debug-file - java daemon tryConnect failed Error: connect ECONNREFUSED 127.0.0.1:45050
+[2025-11-16T15:47:46.345] [DEBUG] debug-file - java daemon started at port 45050 pid 13356
+[2025-11-16T15:47:39.879] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-16T15:47:40.364] [DEBUG] debug-file - env: daemon=true
+[2025-11-16T15:47:39.886] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.0.0',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2025-11-16T15:47:52.387] [DEBUG] debug-file - session manager: set active socket. socketId=dbsgP_ZC4CvI0T1JAAAB
+[2025-11-16T15:47:52.410] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-16T15:47:52.430] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-16T15:47:52.459] [DEBUG] debug-file - Cache service initialization finished in 29 ms 
+[2025-11-16T15:47:52.462] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-16T15:49:29.104] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-11-16T15:49:29.173] [DEBUG] debug-file - env: daemon=true
+[2025-11-16T15:49:29.106] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.0.0',
+  dependencies: {},
+  execution: {},
+  logging: {},
+  debugging: {},
+  nodeOptions: {}
+}
+[2025-11-16T15:49:30.111] [DEBUG] debug-file - java daemon tryConnect failed Error: connect ECONNREFUSED 127.0.0.1:45050
+[2025-11-16T15:49:30.119] [DEBUG] debug-file - java daemon started at port 45050 pid 22792
+[2025-11-16T15:49:30.168] [DEBUG] debug-file - session manager: set active socket. socketId=t4XpZNWpYJqBoJTGAAAB
+[2025-11-16T15:49:31.183] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-16T15:49:31.202] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined
+}
+[2025-11-16T15:49:31.209] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2025-11-16T15:49:31.213] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-16T15:50:18.120] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-16T15:50:18.121] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-16T15:50:18.866] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-11-16T15:50:18.867] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-11-16T15:50:18.869] [DEBUG] debug-file - Product 'default' build option initialized
+[2025-11-16T15:50:18.870] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-11-16T15:50:18.878] [DEBUG] debug-file - Obtain build option for product 'default'in this build.
+[2025-11-16T15:50:18.956] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-11-16T15:50:18.986] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-11-16T15:50:19.003] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-11-16T15:50:19.015] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-11-16T15:50:19.145] [DEBUG] debug-file - Sdk init in 164 ms 
+[2025-11-16T15:50:19.168] [DEBUG] debug-file - Project task initialization takes 18 ms 
+[2025-11-16T15:50:19.169] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-16T15:50:19.169] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-16T15:50:19.169] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+[2025-11-16T15:50:19.172] [DEBUG] debug-file - hvigorfile, resolving E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-16T15:50:19.226] [DEBUG] debug-file - hvigorfile, require result:  { default: { plugins: [] } }
+[2025-11-16T15:50:19.227] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2025-11-16T15:50:19.232] [DEBUG] debug-file - failed to load cangjie to dynamically generate schemas: Error: Cannot find module '@ohos/cangjie-build-support/index'
+Require stack:
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js
+- D:\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\index.js
+- E:\Desktop\Harmony_project\MyApplication\hvigorfile.ts
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- D:\DevEco Studio\tools\hvigor\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+[2025-11-16T15:50:19.276] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-16T15:50:19.277] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-16T15:50:19.278] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-16T15:50:19.282] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-16T15:50:19.282] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-16T15:50:19.282] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-16T15:50:19.282] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=release
+[2025-11-16T15:50:19.283] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-16T15:50:19.284] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-16T15:50:19.284] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-16T15:50:19.284] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-16T15:50:19.285] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-16T15:50:19.285] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-11-16T15:50:19.285] [DEBUG] debug-file - Target 'default' config initialized
+[2025-11-16T15:50:19.286] [DEBUG] debug-file - Target 'ohosTest' config initialized
+[2025-11-16T15:50:19.286] [DEBUG] debug-file - Module 'entry' target 'default' build option initialized
+[2025-11-16T15:50:19.287] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option initialized
+[2025-11-16T15:50:19.287] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-11-16T15:50:19.287] [DEBUG] debug-file - Obtain build option for module 'entry' target 'default'in this build.
+[2025-11-16T15:50:19.305] [DEBUG] debug-file - Module entry task initialization takes 16 ms 
+[2025-11-16T15:50:19.305] [DEBUG] debug-file - hvigorfile, binding custom plugins []
+[2025-11-16T15:50:19.306] [DEBUG] debug-file - hvigorfile, no custom plugins were found in E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-16T15:50:19.306] [DEBUG] debug-file - hvigorfile, resolve finished E:\Desktop\Harmony_project\MyApplication\entry\hvigorfile.ts
+[2025-11-16T15:50:19.392] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 85 ms 
+[2025-11-16T15:50:19.393] [DEBUG] debug-file - project has submodules:entry
+[2025-11-16T15:50:19.397] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-11-16T15:50:19.411] [DEBUG] debug-file - load to the disk finished
+[2025-11-16T15:50:19.414] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-16T15:50:19.524] [DEBUG] debug-file - Module MyApplication Collected Dependency: 
+[2025-11-16T15:50:19.525] [DEBUG] debug-file - Module MyApplication's total dependency: 0
+[2025-11-16T15:50:19.528] [DEBUG] debug-file - Start to initialize dependency information.
+[2025-11-16T15:50:19.536] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-11-16T15:50:19.536] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-11-16T15:50:19.550] [DEBUG] debug-file - Configuration phase cost:48 s 340 ms 
+[2025-11-16T15:50:19.556] [DEBUG] debug-file - Configuration task cost before running: 48 s 367 ms 
+[2025-11-16T15:50:19.579] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2025-11-16T15:50:19.584] [DEBUG] debug-file - Task 'entry:default@PreBuild' cost while wrapping incremental declarations: 2 ms 
+[2025-11-16T15:50:19.620] [DEBUG] debug-file - Incremental task entry:default@PreBuild pre-execution cost: 25 ms .
+[2025-11-16T15:50:19.620] [DEBUG] debug-file - entry : default@PreBuild cost memory 0.76458740234375
+[2025-11-16T15:50:19.629] [INFO] debug-file - UP-TO-DATE :entry:default@PreBuild...  
+[2025-11-16T15:50:19.631] [DEBUG] debug-file - Executing task :entry:default@CreateModuleInfo
+[2025-11-16T15:50:19.632] [DEBUG] debug-file - Task 'entry:default@CreateModuleInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:19.634] [DEBUG] debug-file - entry : default@CreateModuleInfo cost memory 0.0418548583984375
+[2025-11-16T15:50:19.635] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 446 ms 
+[2025-11-16T15:50:19.636] [INFO] debug-file - Finished :entry:default@CreateModuleInfo... after 4 ms 
+[2025-11-16T15:50:19.641] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2025-11-16T15:50:19.644] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 3 ms 
+[2025-11-16T15:50:19.649] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata pre-execution cost: 4 ms .
+[2025-11-16T15:50:19.649] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.09612274169921875
+[2025-11-16T15:50:19.650] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateMetadata...  
+[2025-11-16T15:50:19.654] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2025-11-16T15:50:19.655] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.016204833984375
+[2025-11-16T15:50:19.656] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 467 ms 
+[2025-11-16T15:50:19.656] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 2 ms 
+[2025-11-16T15:50:19.662] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2025-11-16T15:50:19.664] [DEBUG] debug-file - Task 'entry:default@MergeProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:19.674] [DEBUG] debug-file - Incremental task entry:default@MergeProfile pre-execution cost: 9 ms .
+[2025-11-16T15:50:19.675] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.1356201171875
+[2025-11-16T15:50:19.676] [INFO] debug-file - UP-TO-DATE :entry:default@MergeProfile...  
+[2025-11-16T15:50:19.681] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2025-11-16T15:50:19.683] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 2 ms 
+[2025-11-16T15:50:19.691] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile pre-execution cost: 7 ms .
+[2025-11-16T15:50:19.691] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.1058502197265625
+[2025-11-16T15:50:19.692] [INFO] debug-file - UP-TO-DATE :entry:default@CreateBuildProfile...  
+[2025-11-16T15:50:19.697] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2025-11-16T15:50:19.698] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.01634979248046875
+[2025-11-16T15:50:19.699] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 510 ms 
+[2025-11-16T15:50:19.701] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 2 ms 
+[2025-11-16T15:50:19.708] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2025-11-16T15:50:19.733] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:19.736] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo pre-execution cost: 3 ms .
+[2025-11-16T15:50:19.737] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.48622894287109375
+[2025-11-16T15:50:19.738] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+[2025-11-16T15:50:19.758] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2025-11-16T15:50:19.760] [DEBUG] debug-file - entry:default@ProcessIntegratedHsp is not up-to-date, since the output file 'E:\Desktop\Harmony_project\MyApplication\build\cache\default\integrated_hsp\integratedHspCache.json' does not exist.
+[2025-11-16T15:50:19.761] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp pre-execution cost: 2 ms .
+[2025-11-16T15:50:19.762] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.06549072265625
+[2025-11-16T15:50:19.763] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 574 ms 
+[2025-11-16T15:50:19.764] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 5 ms 
+[2025-11-16T15:50:19.772] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2025-11-16T15:50:19.773] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.01753997802734375
+[2025-11-16T15:50:19.774] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 585 ms 
+[2025-11-16T15:50:19.775] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 2 ms 
+[2025-11-16T15:50:19.780] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2025-11-16T15:50:19.794] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo pre-execution cost: 10 ms .
+[2025-11-16T15:50:19.794] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.13985443115234375
+[2025-11-16T15:50:19.796] [INFO] debug-file - UP-TO-DATE :entry:default@MakePackInfo...  
+[2025-11-16T15:50:19.801] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2025-11-16T15:50:19.802] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2025-11-16T15:50:19.805] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 4 ms 
+[2025-11-16T15:50:19.868] [DEBUG] debug-file - entry:default@SyscapTransform is not up-to-date, since the output file 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\syscap\default\rpcid.sc' does not exist.
+[2025-11-16T15:50:19.868] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform pre-execution cost: 63 ms .
+[2025-11-16T15:50:19.869] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.1623992919921875
+[2025-11-16T15:50:19.870] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 681 ms 
+[2025-11-16T15:50:19.871] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 69 ms 
+[2025-11-16T15:50:19.878] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2025-11-16T15:50:19.903] [DEBUG] debug-file - Task 'entry:default@ProcessProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:19.907] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile pre-execution cost: 3 ms .
+[2025-11-16T15:50:19.908] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 0.14272308349609375
+[2025-11-16T15:50:19.909] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessProfile...  
+[2025-11-16T15:50:19.912] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2025-11-16T15:50:19.922] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap pre-execution cost: 8 ms .
+[2025-11-16T15:50:19.923] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.16423797607421875
+[2025-11-16T15:50:19.924] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessRouterMap...  
+[2025-11-16T15:50:19.928] [DEBUG] debug-file - Executing task :entry:default@ProcessShareConfig
+[2025-11-16T15:50:19.938] [DEBUG] debug-file - Incremental task entry:default@ProcessShareConfig pre-execution cost: 9 ms .
+[2025-11-16T15:50:19.938] [DEBUG] debug-file - entry : default@ProcessShareConfig cost memory 0.14774322509765625
+[2025-11-16T15:50:19.940] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessShareConfig...  
+[2025-11-16T15:50:19.944] [DEBUG] debug-file - Executing task :entry:default@ProcessStartupConfig
+[2025-11-16T15:50:19.945] [DEBUG] debug-file - Task 'entry:default@ProcessStartupConfig' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:19.948] [DEBUG] debug-file - entry:default@ProcessStartupConfig is not up-to-date, since the output file 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\startup\default\startup_config.json' does not exist.
+[2025-11-16T15:50:19.948] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig pre-execution cost: 2 ms .
+[2025-11-16T15:50:19.965] [DEBUG] debug-file - entry : default@ProcessStartupConfig cost memory 0.1493072509765625
+[2025-11-16T15:50:19.965] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 777 ms 
+[2025-11-16T15:50:19.967] [INFO] debug-file - Finished :entry:default@ProcessStartupConfig... after 22 ms 
+[2025-11-16T15:50:19.970] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2025-11-16T15:50:19.971] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.02388763427734375
+[2025-11-16T15:50:19.972] [DEBUG] debug-file - runTaskFromQueue task cost before running: 48 s 783 ms 
+[2025-11-16T15:50:19.973] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 3 ms 
+[2025-11-16T15:50:19.977] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2025-11-16T15:50:19.998] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2025-11-16T15:50:19.999] [DEBUG] debug-file - Task 'entry:default@ProcessResource' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:20.004] [DEBUG] debug-file - Incremental task entry:default@ProcessResource pre-execution cost: 4 ms .
+[2025-11-16T15:50:20.004] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.1412200927734375
+[2025-11-16T15:50:20.011] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessResource...  
+[2025-11-16T15:50:20.018] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2025-11-16T15:50:20.021] [DEBUG] debug-file - Task 'entry:default@GenerateLoaderJson' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:20.073] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson pre-execution cost: 20 ms .
+[2025-11-16T15:50:20.073] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.5256805419921875
+[2025-11-16T15:50:20.086] [INFO] debug-file - UP-TO-DATE :entry:default@GenerateLoaderJson...  
+[2025-11-16T15:50:20.090] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2025-11-16T15:50:20.104] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs pre-execution cost: 8 ms .
+[2025-11-16T15:50:20.105] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.10980224609375
+[2025-11-16T15:50:20.106] [INFO] debug-file - UP-TO-DATE :entry:default@ProcessLibs...  
+[2025-11-16T15:50:20.110] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2025-11-16T15:50:20.112] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2025-11-16T15:50:20.204] [DEBUG] debug-file - Incremental task entry:default@CompileResource pre-execution cost: 70 ms .
+[2025-11-16T15:50:20.204] [DEBUG] debug-file - entry : default@CompileResource cost memory 0.9855575561523438
+[2025-11-16T15:50:20.207] [INFO] debug-file - UP-TO-DATE :entry:default@CompileResource...  
+[2025-11-16T15:50:20.211] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2025-11-16T15:50:20.212] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:20.216] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip pre-execution cost: 4 ms .
+[2025-11-16T15:50:20.216] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.08751678466796875
+[2025-11-16T15:50:20.217] [INFO] debug-file - UP-TO-DATE :entry:default@DoNativeStrip...  
+[2025-11-16T15:50:20.221] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2025-11-16T15:50:20.223] [DEBUG] debug-file - obfuscationOptions: undefined
+[2025-11-16T15:50:20.277] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS pre-execution cost: 43 ms .
+[2025-11-16T15:50:20.277] [DEBUG] debug-file - entry : default@CompileArkTS cost memory -12.757377624511719
+[2025-11-16T15:50:20.282] [INFO] debug-file - UP-TO-DATE :entry:default@CompileArkTS...  
+[2025-11-16T15:50:20.285] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2025-11-16T15:50:20.294] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.13291168212890625
+[2025-11-16T15:50:20.295] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 106 ms 
+[2025-11-16T15:50:20.295] [INFO] debug-file - Finished :entry:default@BuildJS... after 10 ms 
+[2025-11-16T15:50:20.300] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2025-11-16T15:50:20.302] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 2 ms 
+[2025-11-16T15:50:20.307] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs pre-execution cost: 5 ms .
+[2025-11-16T15:50:20.307] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.1042327880859375
+[2025-11-16T15:50:20.308] [INFO] debug-file - UP-TO-DATE :entry:default@CacheNativeLibs...  
+[2025-11-16T15:50:20.311] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2025-11-16T15:50:20.312] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2025-11-16T15:50:20.312] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:20.316] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson pre-execution cost: 4 ms .
+[2025-11-16T15:50:20.316] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.0978546142578125
+[2025-11-16T15:50:20.317] [INFO] debug-file - UP-TO-DATE :entry:default@GeneratePkgModuleJson...  
+[2025-11-16T15:50:20.320] [DEBUG] debug-file - Executing task :entry:default@ProcessCompiledResources
+[2025-11-16T15:50:20.320] [DEBUG] debug-file - File: 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\preload\default\preload.json' from 'preloadSoJsonPath' is not exists, just ignore.
+[2025-11-16T15:50:20.321] [DEBUG] debug-file - Task 'entry:default@ProcessCompiledResources' cost while wrapping incremental declarations: 1 ms 
+[2025-11-16T15:50:20.323] [DEBUG] debug-file - entry : default@ProcessCompiledResources cost memory 0.064422607421875
+[2025-11-16T15:50:20.323] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 135 ms 
+[2025-11-16T15:50:20.324] [INFO] debug-file - Finished :entry:default@ProcessCompiledResources... after 4 ms 
+[2025-11-16T15:50:20.330] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2025-11-16T15:50:20.371] [DEBUG] debug-file - Incremental task entry:default@PackageHap pre-execution cost: 37 ms .
+[2025-11-16T15:50:20.371] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.6233444213867188
+[2025-11-16T15:50:20.373] [INFO] debug-file - UP-TO-DATE :entry:default@PackageHap...  
+[2025-11-16T15:50:20.376] [DEBUG] debug-file - Executing task :entry:default@PackingCheck
+[2025-11-16T15:50:20.395] [DEBUG] debug-file - entry : default@PackingCheck cost memory 0.8305206298828125
+[2025-11-16T15:50:20.395] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 206 ms 
+[2025-11-16T15:50:20.396] [INFO] debug-file - Finished :entry:default@PackingCheck... after 19 ms 
+[2025-11-16T15:50:20.400] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2025-11-16T15:50:20.401] [WARN] debug-file - Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in E:\Desktop\Harmony_project\MyApplication\build-profile.json5.
+[2025-11-16T15:50:20.404] [DEBUG] debug-file - entry:default@SignHap is not up-to-date, since the output file 'E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-signed.hap' does not exist.
+[2025-11-16T15:50:20.404] [DEBUG] debug-file - Incremental task entry:default@SignHap pre-execution cost: 2 ms .
+[2025-11-16T15:50:20.406] [DEBUG] debug-file - entry : default@SignHap cost memory 0.1038055419921875
+[2025-11-16T15:50:20.406] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 218 ms 
+[2025-11-16T15:50:20.408] [INFO] debug-file - Finished :entry:default@SignHap... after 7 ms 
+[2025-11-16T15:50:20.411] [DEBUG] debug-file - Executing task :entry:default@CollectDebugSymbol
+[2025-11-16T15:50:20.414] [DEBUG] debug-file - entry : default@CollectDebugSymbol cost memory 0.09450531005859375
+[2025-11-16T15:50:20.415] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 226 ms 
+[2025-11-16T15:50:20.415] [INFO] debug-file - Finished :entry:default@CollectDebugSymbol... after 4 ms 
+[2025-11-16T15:50:20.416] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2025-11-16T15:50:20.416] [DEBUG] debug-file - entry : assembleHap cost memory 0.01451873779296875
+[2025-11-16T15:50:20.417] [DEBUG] debug-file - runTaskFromQueue task cost before running: 49 s 228 ms 
+[2025-11-16T15:50:20.417] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2025-11-16T15:50:20.438] [INFO] debug-file - BUILD SUCCESSFUL in 49 s 249 ms 
+[2025-11-16T15:50:20.439] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@PreBuild is up-to-date.
+[2025-11-16T15:50:20.440] [DEBUG] debug-file - Update task entry:default@CreateModuleInfo output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\generated\profile\default\ModuleInfo.ts cache.
+[2025-11-16T15:50:20.441] [DEBUG] debug-file - Incremental task entry:default@CreateModuleInfo post-execution cost:2 ms .
+[2025-11-16T15:50:20.441] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateMetadata is up-to-date.
+[2025-11-16T15:50:20.442] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MergeProfile is up-to-date.
+[2025-11-16T15:50:20.442] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CreateBuildProfile is up-to-date.
+[2025-11-16T15:50:20.442] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgContextInfo is up-to-date.
+[2025-11-16T15:50:20.442] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:E:\Desktop\Harmony_project\MyApplication\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2025-11-16T15:50:20.443] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2025-11-16T15:50:20.443] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@MakePackInfo is up-to-date.
+[2025-11-16T15:50:20.444] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\DevEco Studio\sdk\default\openharmony\toolchains\syscap_tool.exe cache by regenerate.
+[2025-11-16T15:50:20.445] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\DevEco Studio\sdk\default\openharmony\ets\api\device-define cache by regenerate.
+[2025-11-16T15:50:20.449] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2025-11-16T15:50:20.451] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:7 ms .
+[2025-11-16T15:50:20.451] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessProfile is up-to-date.
+[2025-11-16T15:50:20.451] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessRouterMap is up-to-date.
+[2025-11-16T15:50:20.451] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessShareConfig is up-to-date.
+[2025-11-16T15:50:20.452] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-16T15:50:20.453] [DEBUG] debug-file - Update task entry:default@ProcessStartupConfig output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\startup\default\startup_config.json cache.
+[2025-11-16T15:50:20.453] [DEBUG] debug-file - Incremental task entry:default@ProcessStartupConfig post-execution cost:3 ms .
+[2025-11-16T15:50:20.454] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessResource is up-to-date.
+[2025-11-16T15:50:20.454] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GenerateLoaderJson is up-to-date.
+[2025-11-16T15:50:20.454] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@ProcessLibs is up-to-date.
+[2025-11-16T15:50:20.454] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CompileResource is up-to-date.
+[2025-11-16T15:50:20.455] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@DoNativeStrip is up-to-date.
+[2025-11-16T15:50:20.455] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CompileArkTS is up-to-date.
+[2025-11-16T15:50:20.457] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-11-16T15:50:20.460] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-11-16T15:50:20.461] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\ark_module.json cache by regenerate.
+[2025-11-16T15:50:20.462] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-11-16T15:50:20.465] [DEBUG] debug-file - Update task entry:default@BuildJS input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2025-11-16T15:50:20.465] [DEBUG] debug-file - Update task entry:default@BuildJS output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\js cache.
+[2025-11-16T15:50:20.466] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:11 ms .
+[2025-11-16T15:50:20.466] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2025-11-16T15:50:20.467] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@GeneratePkgModuleJson is up-to-date.
+[2025-11-16T15:50:20.467] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2025-11-16T15:50:20.467] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@PackageHap is up-to-date.
+[2025-11-16T15:50:20.468] [DEBUG] debug-file - Update task entry:default@SignHap input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-unsigned.hap cache by regenerate.
+[2025-11-16T15:50:20.469] [DEBUG] debug-file - Update task entry:default@SignHap output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2025-11-16T15:50:20.470] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:3 ms .
+[2025-11-16T15:50:20.471] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2025-11-16T15:50:20.472] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-11-16T15:50:20.473] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:E:\Desktop\Harmony_project\MyApplication\entry\build\default\outputs\default\symbol cache.
+[2025-11-16T15:50:20.474] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:5 ms .
+[2025-11-16T15:50:20.528] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-16T15:50:20.528] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-11-16T15:50:20.528] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-11-16T15:50:20.529] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-11-16T15:50:20.530] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-11-16T15:50:20.534] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-11-16T15:50:20.541] [DEBUG] debug-file - Cleanup worker 0.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Cleanup worker 1.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-11-16T15:50:20.542] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-11-16T15:50:20.544] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-11-16T15:50:20.551] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-11-16T15:50:20.553] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-16T15:50:20.554] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-11-16T15:50:20.555] [DEBUG] debug-file - worker[1] exits with exit code 0.
